@@ -80,10 +80,11 @@ public class IJKLCameraMod {
         double deltaYaw = 0.0;
         double deltaPitch = 0.0;
 
-        if (LOOK_LEFT.isDown())  deltaYaw -= YAW_SPEED * 150.0 * deltaSeconds;
-        if (LOOK_RIGHT.isDown()) deltaYaw += YAW_SPEED * 150.0 * deltaSeconds;
-        if (LOOK_UP.isDown())    deltaPitch -= PITCH_SPEED * 150.0 * deltaSeconds;
-        if (LOOK_DOWN.isDown())  deltaPitch += PITCH_SPEED * 150.0 * deltaSeconds;
+        long window = mc.getWindow().getWindow();
+        if (InputMappings.isKeyDown(window, LOOK_LEFT.getKey().getValue()))  deltaYaw -= YAW_SPEED * 150.0 * deltaSeconds;
+        if (InputMappings.isKeyDown(window, LOOK_RIGHT.getKey().getValue())) deltaYaw += YAW_SPEED * 150.0 * deltaSeconds;
+        if (InputMappings.isKeyDown(window, LOOK_UP.getKey().getValue()))    deltaPitch -= PITCH_SPEED * 150.0 * deltaSeconds;
+        if (InputMappings.isKeyDown(window, LOOK_DOWN.getKey().getValue()))  deltaPitch += PITCH_SPEED * 150.0 * deltaSeconds;
 
         if (deltaYaw != 0.0 || deltaPitch != 0.0) {
             // turn() in 1.16.5 official mappings rotates yaw & pitch identically to mouse input
