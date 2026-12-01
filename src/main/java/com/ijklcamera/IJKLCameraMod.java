@@ -60,4 +60,3 @@ public class IJKLCameraMod {
             mc.player.turn(deltaYaw, deltaPitch);
         }
     }
-}
