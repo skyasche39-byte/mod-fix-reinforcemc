@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="ijklcamera"
+version="1.0.0"
+displayName="IJKL Camera Look"
+description='''
+Allows looking around smoothly using I, J, K, and L keys in Minecraft 1.16.5 as an alternative to the mouse.
+'''
+
+[[dependencies.ijklcamera]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.ijklcamera]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="CLIENT"
